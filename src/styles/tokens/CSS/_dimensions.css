@@ -1,0 +1,15 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root {
+  --base: 0.5rem;
+  --width-host-dashboard-event: 560rem;
+  --linear-100: var(--base)*1;
+  --linear-200: var(--base)*2;
+  --linear-300: var(--base)*3;
+  --linear-400: var(--base)*4;
+  --linear-600: var(--base)*6;
+  --linear-1000: var(--base)*10;
+  --linear-050: var(--base)*0.5;
+}

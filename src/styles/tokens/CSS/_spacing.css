@@ -1,0 +1,67 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root {
+  --spacing-small: var(--linear-200);
+  --spacing-medium: var(--linear-300);
+  --spacing-large: var(--linear-600);
+  --spacing-extra-small: var(--linear-100);
+  --spacing-extra-large: var(--linear-1000);
+  --padding-event-card-image-all: var(--spacing-extra-small);
+  --padding-event-card-background-visible-all: var(--spacing-small);
+  --padding-tab-vertical: var(--spacing-small);
+  --padding-body-desktop-horizontal: var(--spacing-extra-large);
+  --padding-body-desktop-vertical: var(--spacing-large);
+  --padding-body-mobile-horizontal: var(--spacing-small);
+  --padding-body-mobile-vertical: var(--spacing-medium);
+  --padding-popup-card-all: var(--spacing-medium);
+  --padding-input-field-all: var(--spacing-small);
+  --padding-dropdown-vertical: var(--spacing-extra-small);
+  --padding-dropdown-item-vertical: var(--spacing-extra-small);
+  --padding-dropdown-item-horizontal: var(--spacing-small);
+  --padding-footer-horizontal: var(--spacing-extra-large);
+  --padding-footer-vertical: var(--spacing-medium);
+  --padding-footer-mobile-horizontal: var(--spacing-small);
+  --padding-footer-mobile-vertical: var(--spacing-small);
+  --padding-edit-details-horizontal: var(--spacing-extra-large);
+  --padding-edit-details-vertical: var(--spacing-large);
+  --padding-host-dashboard-events-banner-all: var(--spacing-small);
+  --padding-search-bar-vertical: var(--spacing-extra-small);
+  --padding-search-bar-horizontal: var(--spacing-medium);
+  --padding-search-bar-section-all: var(--spacing-medium);
+  --padding-mobile-search-card-all: var(--spacing-small);
+  --padding-book-event-card-all: var(--spacing-medium);
+  --padding-search-bar-small-horizontal: var(--spacing-small);
+  --padding-search-bar-small-vertical: var(--spacing-extra-small);
+  --padding-header-large-vertical: var(--spacing-medium);
+  --padding-header-large-horizontal: var(--spacing-extra-large);
+  --padding-header-mobile-horizontal: var(--spacing-small);
+  --padding-header-mobile-vertical: var(--spacing-small);
+  --padding-button-vertical: var(--spacing-small);
+  --padding-button-horizontal: var(--spacing-medium);
+  --padding-button-small-horizontal: var(--spacing-extra-small);
+  --padding-button-small-vertical: var(--spacing-extra-small);
+  --gap-event-card-row: var(--spacing-extra-small);
+  --gap-tab-all: var(--spacing-extra-small);
+  --gap-tab-highlight-row: var(--spacing-medium);
+  --gap-body-content-all: var(--spacing-small);
+  --gap-body-sub-content-all: var(--spacing-extra-small);
+  --gap-body-section-all: var(--spacing-medium);
+  --gap-body-title-all: var(--spacing-large);
+  --gap-popup-card-all: var(--spacing-medium);
+  --gap-popup-card-content-all: var(--spacing-small);
+  --gap-popup-card-sub-content-all: var(--spacing-extra-small);
+  --gap-search-bar-column: var(--spacing-extra-small);
+  --gap-search-bar-section-row: var(--spacing-small);
+  --gap-search-bar-section-buttons-column: var(--spacing-extra-small);
+  --gap-search-bar-section-buttons-row: var(--spacing-extra-small);
+  --gap-search-bar-section-location-row: var(--spacing-extra-small);
+  --gap-mobile-search-card-content-all: var(--spacing-small);
+  --gap-mobile-search-card-sub-content-all: var(--spacing-extra-small);
+  --gap-book-event-card-all: var(--spacing-small);
+  --gap-search-bar-small-column: var(--spacing-extra-small);
+  --gap-search-results-row: var(--spacing-extra-small);
+  --gap-header-all: var(--spacing-small);
+  --gap-button-all: var(--spacing-extra-small);
+}

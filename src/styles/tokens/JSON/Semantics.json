@@ -1,0 +1,121 @@
+{
+  "color": {
+    "surface": {
+      "level1": {
+        "$value": "{color.stone.950}",
+        "$type": "color",
+        "$description": ""
+      },
+      "level2": {
+        "$value": "{color.stone.900}",
+        "$type": "color",
+        "$description": ""
+      },
+      "hover": {
+        "$value": "{color.stone.500}",
+        "$type": "color",
+        "$description": ""
+      },
+      "level3": {
+        "$value": "{color.stone.700}",
+        "$type": "color",
+        "$description": ""
+      },
+      "level4": {
+        "$value": "{color.stone.600}",
+        "$type": "color",
+        "$description": ""
+      },
+      "disabled": {
+        "$value": "{color.stone.800}",
+        "$type": "color",
+        "$description": ""
+      },
+      "active": {
+        "$value": "{color.white}",
+        "$type": "color",
+        "$description": ""
+      }
+    },
+    "stroke": {
+      "default": {
+        "$value": "{color.stone.800}",
+        "$type": "color",
+        "$description": ""
+      },
+      "bright": {
+        "$value": "{color.white}",
+        "$type": "color",
+        "$description": ""
+      }
+    },
+    "icon": {
+      "default": {
+        "$value": "{color.stone.400}",
+        "$type": "color",
+        "$description": ""
+      },
+      "bright": {
+        "$value": "{color.white}",
+        "$type": "color",
+        "$description": ""
+      }
+    },
+    "text": {
+      "default": {
+        "$value": "{color.white}",
+        "$type": "color",
+        "$description": ""
+      },
+      "subtle": {
+        "$value": "{color.stone.400}",
+        "$type": "color",
+        "$description": ""
+      }
+    }
+  },
+  "radius": {
+    "small": {
+      "$value": "{radius.100}",
+      "$type": "borderRadius",
+      "$description": ""
+    },
+    "medium": {
+      "$value": "{radius.200}",
+      "$type": "borderRadius",
+      "$description": ""
+    },
+    "large": {
+      "$value": "{radius.400}",
+      "$type": "borderRadius",
+      "$description": ""
+    }
+  },
+  "spacing": {
+    "small": {
+      "$value": "{linear.200}",
+      "$type": "spacing",
+      "$description": ""
+    },
+    "medium": {
+      "$value": "{linear.300}",
+      "$type": "spacing",
+      "$description": ""
+    },
+    "large": {
+      "$value": "{linear.600}",
+      "$type": "spacing",
+      "$description": ""
+    },
+    "extraSmall": {
+      "$value": "{linear.100}",
+      "$type": "spacing",
+      "$description": ""
+    },
+    "extraLarge": {
+      "$value": "{linear.1000}",
+      "$type": "spacing",
+      "$description": ""
+    }
+  }
+}

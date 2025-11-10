@@ -1,0 +1,19 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root {
+  --font-family-display: Poppins;
+  --font-family-interface: DM Sans;
+  --font-size-interface-large: 16;
+  --font-size-interface-medium: 14;
+  --font-size-interface-small: 12;
+  --font-line-height-display: 1.25;
+  --font-line-height-interface: 1.32;
+  --font-weight-interface-regular: 400;
+  --font-weight-interface-bold: 700;
+  --font-weight-display: 700;
+  --font-size-display-large: var(--linear-600);
+  --font-size-display-medium: var(--linear-400);
+  --font-size-display-small: var(--linear-300);
+}

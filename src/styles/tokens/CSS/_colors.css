@@ -1,0 +1,77 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root {
+  --color-brand-primary: #bd1444;
+  --color-brand-accent: #a40b73;
+  --color-stone-400: #a8a29e;
+  --color-stone-500: #78716c;
+  --color-stone-600: #57534d;
+  --color-stone-700: #44403c;
+  --color-stone-800: #292524;
+  --color-stone-900: #1c1917;
+  --color-stone-950: #0c0a09;
+  --color-white: #ffffff;
+  --color-surface-level1: var(--color-stone-950);
+  --color-surface-level2: var(--color-stone-900);
+  --color-surface-hover: var(--color-stone-500);
+  --color-surface-level3: var(--color-stone-700);
+  --color-surface-level4: var(--color-stone-600);
+  --color-surface-disabled: var(--color-stone-800);
+  --color-surface-active: var(--color-white);
+  --color-stroke-default: var(--color-stone-800);
+  --color-stroke-bright: var(--color-white);
+  --color-icon-default: var(--color-stone-400);
+  --color-icon-bright: var(--color-white);
+  --color-text-default: var(--color-white);
+  --color-text-subtle: var(--color-stone-400);
+  --color-tab-stroke: var(--color-brand-primary);
+  --color-surface-body: var(--color-surface-level1);
+  --color-dashboard-events-banner-background: var(--color-surface-level2);
+  --color-event-card-background-visible: var(--color-surface-level2);
+  --color-tab-icon-selected: var(--color-icon-bright);
+  --color-tab-icon-default: var(--color-icon-default);
+  --color-popup-card-background: var(--color-surface-level2);
+  --color-popup-card-divider: var(--color-stroke-default);
+  --color-illustration: var(--color-icon-default);
+  --color-input-field-background: var(--color-surface-level3);
+  --color-dropdown-background-default: var(--color-surface-level3);
+  --color-dropdown-background-hover: var(--color-surface-hover);
+  --color-dropdown-divider: var(--color-stroke-default);
+  --color-footer-background: var(--color-surface-level2);
+  --color-footer-stroke: var(--color-stroke-default);
+  --color-host-event-details-active-status-active: var(--color-surface-active);
+  --color-host-event-details-active-status-inactive: var(--color-surface-disabled);
+  --color-progress-bar-background: var(--color-surface-level3);
+  --color-search-bar-background-default: var(--color-surface-level3);
+  --color-search-bar-background-deselected: var(--color-surface-disabled);
+  --color-search-bar-background-hover: var(--color-surface-hover);
+  --color-search-bar-stroke: var(--color-stroke-default);
+  --color-search-bar-divider: var(--color-stroke-default);
+  --color-mobile-search-card-background: var(--color-surface-level2);
+  --color-image-placeholder-background: var(--color-surface-level1);
+  --color-image-placeholder-stroke: var(--color-stroke-default);
+  --color-header-background: var(--color-surface-level2);
+  --color-header-stroke: var(--color-stroke-default);
+  --color-button-secondary-default: var(--color-surface-level3);
+  --color-button-secondary-hover: var(--color-surface-hover);
+  --color-button-secondary-disabled: var(--color-surface-disabled);
+  --color-button-icon-background-default: var(--color-surface-level3);
+  --color-button-icon-stroke-default: var(--color-stroke-default);
+  --color-button-icon-stroke-hover: var(--color-stroke-bright);
+  --color-button-icon-visual: var(--color-icon-default);
+  --color-button-small-background-hover: var(--color-surface-hover);
+  --color-button-small-background-default: var(--color-surface-level4);
+  --color-button-small-background-disabled: var(--color-surface-disabled);
+  --color-button-primary-disabled: var(--color-surface-disabled);
+  --color-button-sign-in-service-background: var(--color-surface-level3);
+  --color-button-sign-in-service-stroke: var(--color-stroke-default);
+  --color-button-small-no-background-background-hover: var(--color-surface-hover);
+  --color-button-toggle-active: var(--color-surface-active);
+  --color-button-toggle-disabled: var(--color-surface-disabled);
+  --color-button-toggle-stroke-disabled: var(--color-stroke-bright);
+  --color-button-input-default: var(--color-surface-level3);
+  --color-button-input-hover: var(--color-surface-hover);
+  --color-search-bar-background-selected: var(--color-search-bar-background-default);
+}

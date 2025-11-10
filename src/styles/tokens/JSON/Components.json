@@ -1,0 +1,804 @@
+{
+  "color": {
+    "dashboard": {
+      "events": {
+        "banner": {
+          "background": {
+            "$value": "{color.surface.level2}",
+            "$type": "color",
+            "$description": ""
+          }
+        }
+      }
+    },
+    "eventCard": {
+      "backgroundVisible": {
+        "$value": "{color.surface.level2}",
+        "$type": "color",
+        "$description": ""
+      }
+    },
+    "tab": {
+      "icon": {
+        "selected": {
+          "$value": "{color.icon.bright}",
+          "$type": "color",
+          "$description": ""
+        },
+        "default": {
+          "$value": "{color.icon.default}",
+          "$type": "color",
+          "$description": ""
+        }
+      },
+      "stroke": {
+        "$value": "{color.brand.primary}",
+        "$type": "color",
+        "$description": ""
+      }
+    },
+    "popupCard": {
+      "background": {
+        "$value": "{color.surface.level2}",
+        "$type": "color",
+        "$description": ""
+      },
+      "divider": {
+        "$value": "{color.stroke.default}",
+        "$type": "color",
+        "$description": ""
+      }
+    },
+    "illustration": {
+      "$value": "{color.icon.default}",
+      "$type": "color",
+      "$description": ""
+    },
+    "inputField": {
+      "background": {
+        "$value": "{color.surface.level3}",
+        "$type": "color",
+        "$description": ""
+      }
+    },
+    "dropdown": {
+      "background": {
+        "default": {
+          "$value": "{color.surface.level3}",
+          "$type": "color",
+          "$description": ""
+        },
+        "hover": {
+          "$value": "{color.surface.hover}",
+          "$type": "color",
+          "$description": ""
+        }
+      },
+      "divider": {
+        "$value": "{color.stroke.default}",
+        "$type": "color",
+        "$description": ""
+      }
+    },
+    "footer": {
+      "background": {
+        "$value": "{color.surface.level2}",
+        "$type": "color",
+        "$description": ""
+      },
+      "stroke": {
+        "$value": "{color.stroke.default}",
+        "$type": "color",
+        "$description": ""
+      }
+    },
+    "hostEventDetails": {
+      "activeStatus": {
+        "active": {
+          "$value": "{color.surface.active}",
+          "$type": "color",
+          "$description": ""
+        },
+        "inactive": {
+          "$value": "{color.surface.disabled}",
+          "$type": "color",
+          "$description": ""
+        }
+      }
+    },
+    "progressBar": {
+      "background": {
+        "$value": "{color.surface.level3}",
+        "$type": "color",
+        "$description": ""
+      }
+    },
+    "surface": {
+      "body": {
+        "$value": "{color.surface.level1}",
+        "$type": "color",
+        "$description": ""
+      }
+    },
+    "searchBar": {
+      "background": {
+        "default": {
+          "$value": "{color.surface.level3}",
+          "$type": "color",
+          "$description": ""
+        },
+        "deselected": {
+          "$value": "{color.surface.disabled}",
+          "$type": "color",
+          "$description": ""
+        },
+        "selected": {
+          "$value": "{color.searchBar.background.default}",
+          "$type": "color",
+          "$description": ""
+        },
+        "hover": {
+          "$value": "{color.surface.hover}",
+          "$type": "color",
+          "$description": ""
+        }
+      },
+      "stroke": {
+        "$value": "{color.stroke.default}",
+        "$type": "color",
+        "$description": ""
+      },
+      "divider": {
+        "$value": "{color.stroke.default}",
+        "$type": "color",
+        "$description": ""
+      }
+    },
+    "mobileSearchCard": {
+      "background": {
+        "$value": "{color.surface.level2}",
+        "$type": "color",
+        "$description": ""
+      }
+    },
+    "imagePlaceholder": {
+      "background": {
+        "$value": "{color.surface.level1}",
+        "$type": "color",
+        "$description": ""
+      },
+      "stroke": {
+        "$value": "{color.stroke.default}",
+        "$type": "color",
+        "$description": ""
+      }
+    },
+    "header": {
+      "background": {
+        "$value": "{color.surface.level2}",
+        "$type": "color",
+        "$description": ""
+      },
+      "stroke": {
+        "$value": "{color.stroke.default}",
+        "$type": "color",
+        "$description": ""
+      }
+    },
+    "button": {
+      "secondary": {
+        "default": {
+          "$value": "{color.surface.level3}",
+          "$type": "color",
+          "$description": ""
+        },
+        "hover": {
+          "$value": "{color.surface.hover}",
+          "$type": "color",
+          "$description": ""
+        },
+        "disabled": {
+          "$value": "{color.surface.disabled}",
+          "$type": "color",
+          "$description": ""
+        }
+      },
+      "icon": {
+        "background": {
+          "default": {
+            "$value": "{color.surface.level3}",
+            "$type": "color",
+            "$description": ""
+          }
+        },
+        "stroke": {
+          "default": {
+            "$value": "{color.stroke.default}",
+            "$type": "color",
+            "$description": ""
+          },
+          "hover": {
+            "$value": "{color.stroke.bright}",
+            "$type": "color",
+            "$description": ""
+          }
+        },
+        "visual": {
+          "$value": "{color.icon.default}",
+          "$type": "color",
+          "$description": ""
+        }
+      },
+      "small": {
+        "background": {
+          "hover": {
+            "$value": "{color.surface.hover}",
+            "$type": "color",
+            "$description": ""
+          },
+          "default": {
+            "$value": "{color.surface.level4}",
+            "$type": "color",
+            "$description": ""
+          },
+          "disabled": {
+            "$value": "{color.surface.disabled}",
+            "$type": "color",
+            "$description": ""
+          }
+        }
+      },
+      "primary": {
+        "disabled": {
+          "$value": "{color.surface.disabled}",
+          "$type": "color",
+          "$description": ""
+        }
+      },
+      "signInService": {
+        "background": {
+          "$value": "{color.surface.level3}",
+          "$type": "color",
+          "$description": ""
+        },
+        "stroke": {
+          "$value": "{color.stroke.default}",
+          "$type": "color",
+          "$description": ""
+        }
+      },
+      "smallNoBackground": {
+        "background": {
+          "hover": {
+            "$value": "{color.surface.hover}",
+            "$type": "color",
+            "$description": ""
+          }
+        }
+      },
+      "toggle": {
+        "active": {
+          "$value": "{color.surface.active}",
+          "$type": "color",
+          "$description": ""
+        },
+        "disabled": {
+          "$value": "{color.surface.disabled}",
+          "$type": "color",
+          "$description": ""
+        },
+        "stroke": {
+          "disabled": {
+            "$value": "{color.stroke.bright}",
+            "$type": "color",
+            "$description": ""
+          }
+        }
+      },
+      "input": {
+        "default": {
+          "$value": "{color.surface.level3}",
+          "$type": "color",
+          "$description": ""
+        },
+        "hover": {
+          "$value": "{color.surface.hover}",
+          "$type": "color",
+          "$description": ""
+        }
+      }
+    }
+  },
+  "radius": {
+    "eventCard": {
+      "backgroundVisible": {
+        "$value": "{radius.medium}",
+        "$type": "borderRadius",
+        "$description": ""
+      }
+    },
+    "popupCard": {
+      "$value": "{radius.medium}",
+      "$type": "borderRadius",
+      "$description": ""
+    },
+    "eventDetails": {
+      "image": {
+        "$value": "{radius.medium}",
+        "$type": "borderRadius",
+        "$description": ""
+      }
+    },
+    "inputField": {
+      "$value": "{radius.small}",
+      "$type": "borderRadius",
+      "$description": ""
+    },
+    "dropdown": {
+      "$value": "{radius.small}",
+      "$type": "borderRadius",
+      "$description": ""
+    },
+    "hostDashboard": {
+      "events": {
+        "banner": {
+          "$value": "{radius.medium}",
+          "$type": "borderRadius",
+          "$description": ""
+        },
+        "image": {
+          "$value": "{radius.medium}",
+          "$type": "borderRadius",
+          "$description": ""
+        }
+      }
+    },
+    "searchBar": {
+      "$value": "{radius.large}",
+      "$type": "borderRadius",
+      "$description": ""
+    },
+    "mobileSearchCard": {
+      "$value": "{radius.medium}",
+      "$type": "borderRadius",
+      "$description": ""
+    },
+    "card": {
+      "image": {
+        "$value": "{radius.medium}",
+        "$type": "borderRadius",
+        "$description": ""
+      }
+    },
+    "button": {
+      "primary": {
+        "$value": "{radius.small}",
+        "$type": "borderRadius",
+        "$description": ""
+      },
+      "searchBar": {
+        "$value": "{radius.large}",
+        "$type": "borderRadius",
+        "$description": ""
+      },
+      "icon": {
+        "$value": "{radius.large}",
+        "$type": "borderRadius",
+        "$description": ""
+      },
+      "secondary": {
+        "$value": "{radius.small}",
+        "$type": "borderRadius",
+        "$description": ""
+      },
+      "small": {
+        "$value": "{radius.small}",
+        "$type": "borderRadius",
+        "$description": ""
+      },
+      "toggle": {
+        "$value": "{radius.large}",
+        "$type": "borderRadius",
+        "$description": ""
+      },
+      "input": {
+        "$value": "{radius.small}",
+        "$type": "borderRadius",
+        "$description": ""
+      }
+    }
+  },
+  "padding": {
+    "eventCard": {
+      "image": {
+        "all": {
+          "$value": "{spacing.extraSmall}",
+          "$type": "spacing",
+          "$description": ""
+        }
+      },
+      "backgroundVisible": {
+        "all": {
+          "$value": "{spacing.small}",
+          "$type": "spacing",
+          "$description": ""
+        }
+      }
+    },
+    "tab": {
+      "vertical": {
+        "$value": "{spacing.small}",
+        "$type": "spacing",
+        "$description": ""
+      }
+    },
+    "body": {
+      "desktop": {
+        "horizontal": {
+          "$value": "{spacing.extraLarge}",
+          "$type": "spacing",
+          "$description": ""
+        },
+        "vertical": {
+          "$value": "{spacing.large}",
+          "$type": "spacing",
+          "$description": ""
+        }
+      },
+      "mobile": {
+        "horizontal": {
+          "$value": "{spacing.small}",
+          "$type": "spacing",
+          "$description": ""
+        },
+        "vertical": {
+          "$value": "{spacing.medium}",
+          "$type": "spacing",
+          "$description": ""
+        }
+      }
+    },
+    "popupCard": {
+      "all": {
+        "$value": "{spacing.medium}",
+        "$type": "spacing",
+        "$description": ""
+      }
+    },
+    "inputField": {
+      "all": {
+        "$value": "{spacing.small}",
+        "$type": "spacing",
+        "$description": ""
+      }
+    },
+    "dropdown": {
+      "vertical": {
+        "$value": "{spacing.extraSmall}",
+        "$type": "spacing",
+        "$description": ""
+      },
+      "item": {
+        "vertical": {
+          "$value": "{spacing.extraSmall}",
+          "$type": "spacing",
+          "$description": ""
+        },
+        "horizontal": {
+          "$value": "{spacing.small}",
+          "$type": "spacing",
+          "$description": ""
+        }
+      }
+    },
+    "footer": {
+      "horizontal": {
+        "$value": "{spacing.extraLarge}",
+        "$type": "spacing",
+        "$description": ""
+      },
+      "vertical": {
+        "$value": "{spacing.medium}",
+        "$type": "spacing",
+        "$description": ""
+      },
+      "mobile": {
+        "horizontal": {
+          "$value": "{spacing.small}",
+          "$type": "spacing",
+          "$description": ""
+        },
+        "vertical": {
+          "$value": "{spacing.small}",
+          "$type": "spacing",
+          "$description": ""
+        }
+      }
+    },
+    "editDetails": {
+      "horizontal": {
+        "$value": "{spacing.extraLarge}",
+        "$type": "spacing",
+        "$description": ""
+      },
+      "vertical": {
+        "$value": "{spacing.large}",
+        "$type": "spacing",
+        "$description": ""
+      }
+    },
+    "hostDashboard": {
+      "events": {
+        "banner": {
+          "all": {
+            "$value": "{spacing.small}",
+            "$type": "spacing",
+            "$description": ""
+          }
+        }
+      }
+    },
+    "searchBar": {
+      "vertical": {
+        "$value": "{spacing.extraSmall}",
+        "$type": "spacing",
+        "$description": ""
+      },
+      "horizontal": {
+        "$value": "{spacing.medium}",
+        "$type": "spacing",
+        "$description": ""
+      },
+      "section": {
+        "all": {
+          "$value": "{spacing.medium}",
+          "$type": "spacing",
+          "$description": ""
+        }
+      }
+    },
+    "mobileSearchCard": {
+      "all": {
+        "$value": "{spacing.small}",
+        "$type": "spacing",
+        "$description": ""
+      }
+    },
+    "bookEventCard": {
+      "all": {
+        "$value": "{spacing.medium}",
+        "$type": "spacing",
+        "$description": ""
+      }
+    },
+    "searchBarSmall": {
+      "horizontal": {
+        "$value": "{spacing.small}",
+        "$type": "spacing",
+        "$description": ""
+      },
+      "vertical": {
+        "$value": "{spacing.extraSmall}",
+        "$type": "spacing",
+        "$description": ""
+      }
+    },
+    "header": {
+      "large": {
+        "vertical": {
+          "$value": "{spacing.medium}",
+          "$type": "spacing",
+          "$description": ""
+        },
+        "horizontal": {
+          "$value": "{spacing.extraLarge}",
+          "$type": "spacing",
+          "$description": ""
+        }
+      },
+      "mobile": {
+        "horizontal": {
+          "$value": "{spacing.small}",
+          "$type": "spacing",
+          "$description": ""
+        },
+        "vertical": {
+          "$value": "{spacing.small}",
+          "$type": "spacing",
+          "$description": ""
+        }
+      }
+    },
+    "button": {
+      "vertical": {
+        "$value": "{spacing.small}",
+        "$type": "spacing",
+        "$description": ""
+      },
+      "horizontal": {
+        "$value": "{spacing.medium}",
+        "$type": "spacing",
+        "$description": ""
+      },
+      "small": {
+        "horizontal": {
+          "$value": "{spacing.extraSmall}",
+          "$type": "spacing",
+          "$description": ""
+        },
+        "vertical": {
+          "$value": "{spacing.extraSmall}",
+          "$type": "spacing",
+          "$description": ""
+        }
+      }
+    }
+  },
+  "gap": {
+    "eventCard": {
+      "row": {
+        "$value": "{spacing.extraSmall}",
+        "$type": "spacing",
+        "$description": ""
+      }
+    },
+    "tab": {
+      "all": {
+        "$value": "{spacing.extraSmall}",
+        "$type": "spacing",
+        "$description": ""
+      },
+      "highlight": {
+        "row": {
+          "$value": "{spacing.medium}",
+          "$type": "spacing",
+          "$description": ""
+        }
+      }
+    },
+    "body": {
+      "content": {
+        "all": {
+          "$value": "{spacing.small}",
+          "$type": "spacing",
+          "$description": ""
+        }
+      },
+      "subContent": {
+        "all": {
+          "$value": "{spacing.extraSmall}",
+          "$type": "spacing",
+          "$description": ""
+        }
+      },
+      "section": {
+        "all": {
+          "$value": "{spacing.medium}",
+          "$type": "spacing",
+          "$description": ""
+        }
+      },
+      "title": {
+        "all": {
+          "$value": "{spacing.large}",
+          "$type": "spacing",
+          "$description": ""
+        }
+      }
+    },
+    "popupCard": {
+      "all": {
+        "$value": "{spacing.medium}",
+        "$type": "spacing",
+        "$description": ""
+      },
+      "content": {
+        "all": {
+          "$value": "{spacing.small}",
+          "$type": "spacing",
+          "$description": ""
+        }
+      },
+      "subContent": {
+        "all": {
+          "$value": "{spacing.extraSmall}",
+          "$type": "spacing",
+          "$description": ""
+        }
+      }
+    },
+    "searchBar": {
+      "column": {
+        "$value": "{spacing.extraSmall}",
+        "$type": "spacing",
+        "$description": ""
+      },
+      "section": {
+        "row": {
+          "$value": "{spacing.small}",
+          "$type": "spacing",
+          "$description": ""
+        },
+        "buttons": {
+          "column": {
+            "$value": "{spacing.extraSmall}",
+            "$type": "spacing",
+            "$description": ""
+          },
+          "row": {
+            "$value": "{spacing.extraSmall}",
+            "$type": "spacing",
+            "$description": ""
+          }
+        },
+        "location": {
+          "row": {
+            "$value": "{spacing.extraSmall}",
+            "$type": "spacing",
+            "$description": ""
+          }
+        }
+      }
+    },
+    "mobileSearchCard": {
+      "content": {
+        "all": {
+          "$value": "{spacing.small}",
+          "$type": "spacing",
+          "$description": ""
+        }
+      },
+      "subContent": {
+        "all": {
+          "$value": "{spacing.extraSmall}",
+          "$type": "spacing",
+          "$description": ""
+        }
+      }
+    },
+    "bookEventCard": {
+      "all": {
+        "$value": "{spacing.small}",
+        "$type": "spacing",
+        "$description": ""
+      }
+    },
+    "searchBarSmall": {
+      "column": {
+        "$value": "{spacing.extraSmall}",
+        "$type": "spacing",
+        "$description": ""
+      }
+    },
+    "searchResults": {
+      "row": {
+        "$value": "{spacing.extraSmall}",
+        "$type": "spacing",
+        "$description": ""
+      }
+    },
+    "header": {
+      "all": {
+        "$value": "{spacing.small}",
+        "$type": "spacing",
+        "$description": ""
+      }
+    },
+    "button": {
+      "all": {
+        "$value": "{spacing.extraSmall}",
+        "$type": "spacing",
+        "$description": ""
+      }
+    }
+  },
+  "width": {
+    "hostDashboard": {
+      "event": {
+        "$value": "560",
+        "$type": "dimension",
+        "$description": ""
+      }
+    }
+  }
+}

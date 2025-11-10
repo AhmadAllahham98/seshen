@@ -1,0 +1,109 @@
+@import "tailwindcss";
+@import "src/styles/tokens.css";
+@import "tw-animate-css";
+
+@import './tokens/css/_colors.css';
+@import './tokens/css/_dimensions.css';
+@import './tokens/css/_radius.css';
+@import './tokens/css/_spacing.css';
+@import './tokens/css/_typography.css';
+
+@import "tailwindcss/preflight";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ============================================
+   SHADCN VARIABLE MAPPING
+   Map shadcn's variables to YOUR design tokens
+   ============================================ */
+
+:root {
+  /* ===== RADIUS TOKENS ===== */
+  --radius: var(--radius-medium);
+  
+  /* ===== COLOR TOKENS (Dark Theme - Your Default) ===== */
+  /* Backgrounds */
+  --background: var(--color-surface-level1);
+  --foreground: var(--color-text-default);
+  
+  /* Cards & Popovers */
+  --card: var(--color-surface-level2);
+  --card-foreground: var(--color-text-default);
+  --popover: var(--color-popup-card-background);
+  --popover-foreground: var(--color-text-default);
+  
+  /* Primary Brand Color */
+  --primary: var(--color-brand-primary);
+  --primary-foreground: var(--color-white);
+  
+  /* Secondary Actions */
+  --secondary: var(--color-surface-level3);
+  --secondary-foreground: var(--color-text-default);
+  
+  /* Muted/Subtle Elements */
+  --muted: var(--color-surface-level3);
+  --muted-foreground: var(--color-text-subtle);
+  
+  /* Accent (Alternative to Primary) */
+  --accent: var(--color-brand-accent);
+  --accent-foreground: var(--color-white);
+  
+  /* Destructive/Error States */
+  --destructive: #dc2626; /* You may want to add this to your design tokens */
+  --destructive-foreground: var(--color-white);
+  
+  /* Borders & Inputs */
+  --border: var(--color-stroke-default);
+  --input: var(--color-input-field-background);
+  --ring: var(--color-brand-primary);
+  
+  /* Charts (if you need them) */
+  --chart-1: var(--color-brand-primary);
+  --chart-2: var(--color-brand-accent);
+  --chart-3: var(--color-stone-400);
+  --chart-4: var(--color-stone-600);
+  --chart-5: var(--color-stone-800);
+}
+
+/* ===== TAILWIND THEME INTEGRATION ===== */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: var(--radius-small);
+  --radius-md: var(--radius-medium);
+  --radius-lg: var(--radius-large);
+  --radius-xl: var(--radius-large);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}

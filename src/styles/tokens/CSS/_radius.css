@@ -1,0 +1,29 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root {
+  --radius-100: var(--linear-100);
+  --radius-200: var(--linear-200);
+  --radius-400: var(--linear-400);
+  --radius-small: var(--radius-100);
+  --radius-medium: var(--radius-200);
+  --radius-large: var(--radius-400);
+  --radius-event-card-background-visible: var(--radius-medium);
+  --radius-popup-card: var(--radius-medium);
+  --radius-event-details-image: var(--radius-medium);
+  --radius-input-field: var(--radius-small);
+  --radius-dropdown: var(--radius-small);
+  --radius-host-dashboard-events-banner: var(--radius-medium);
+  --radius-host-dashboard-events-image: var(--radius-medium);
+  --radius-search-bar: var(--radius-large);
+  --radius-mobile-search-card: var(--radius-medium);
+  --radius-card-image: var(--radius-medium);
+  --radius-button-primary: var(--radius-small);
+  --radius-button-search-bar: var(--radius-large);
+  --radius-button-icon: var(--radius-large);
+  --radius-button-secondary: var(--radius-small);
+  --radius-button-small: var(--radius-small);
+  --radius-button-toggle: var(--radius-large);
+  --radius-button-input: var(--radius-small);
+}

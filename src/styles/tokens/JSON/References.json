@@ -1,0 +1,202 @@
+{
+  "font": {
+    "family": {
+      "display": {
+        "$value": [
+          "Poppins"
+        ],
+        "$type": "fontFamilies",
+        "$description": ""
+      },
+      "interface": {
+        "$value": [
+          "DM Sans"
+        ],
+        "$type": "fontFamilies",
+        "$description": ""
+      }
+    },
+    "size": {
+      "display": {
+        "large": {
+          "$value": "{linear.600}",
+          "$type": "fontSizes",
+          "$description": ""
+        },
+        "medium": {
+          "$value": "{linear.400}",
+          "$type": "fontSizes",
+          "$description": ""
+        },
+        "small": {
+          "$value": "{linear.300}",
+          "$type": "fontSizes",
+          "$description": ""
+        }
+      },
+      "interface": {
+        "large": {
+          "$value": "16",
+          "$type": "fontSizes",
+          "$description": ""
+        },
+        "medium": {
+          "$value": "14",
+          "$type": "fontSizes",
+          "$description": ""
+        },
+        "small": {
+          "$value": "12",
+          "$type": "fontSizes",
+          "$description": ""
+        }
+      }
+    },
+    "lineHeight": {
+      "display": {
+        "$value": "1.25",
+        "$type": "number",
+        "$description": ""
+      },
+      "interface": {
+        "$value": "1.32",
+        "$type": "number",
+        "$description": ""
+      }
+    },
+    "weight": {
+      "interface": {
+        "regular": {
+          "$value": "400",
+          "$type": "fontWeights",
+          "$description": ""
+        },
+        "bold": {
+          "$value": "700",
+          "$type": "fontWeights",
+          "$description": ""
+        }
+      },
+      "display": {
+        "$value": "700",
+        "$type": "fontWeights",
+        "$description": ""
+      }
+    }
+  },
+  "color": {
+    "brand": {
+      "primary": {
+        "$value": "#BD1444",
+        "$type": "color",
+        "$description": ""
+      },
+      "accent": {
+        "$value": "#A40B73",
+        "$type": "color",
+        "$description": ""
+      }
+    },
+    "stone": {
+      "400": {
+        "$value": "#a8A29e",
+        "$type": "color",
+        "$description": ""
+      },
+      "500": {
+        "$value": "#78716C",
+        "$type": "color",
+        "$description": ""
+      },
+      "600": {
+        "$value": "#57534d",
+        "$type": "color",
+        "$description": ""
+      },
+      "700": {
+        "$value": "#44403c",
+        "$type": "color",
+        "$description": ""
+      },
+      "800": {
+        "$value": "#292524",
+        "$type": "color",
+        "$description": ""
+      },
+      "900": {
+        "$value": "#1c1917",
+        "$type": "color",
+        "$description": ""
+      },
+      "950": {
+        "$value": "#0c0a09",
+        "$type": "color",
+        "$description": ""
+      }
+    },
+    "white": {
+      "$value": "#ffffff",
+      "$type": "color",
+      "$description": ""
+    }
+  },
+  "base": {
+    "$value": "0.5rem",
+    "$type": "dimension",
+    "$description": ""
+  },
+  "linear": {
+    "100": {
+      "$value": "{base}*1",
+      "$type": "dimension",
+      "$description": ""
+    },
+    "200": {
+      "$value": "{base}*2",
+      "$type": "dimension",
+      "$description": ""
+    },
+    "300": {
+      "$value": "{base}*3",
+      "$type": "dimension",
+      "$description": ""
+    },
+    "400": {
+      "$value": "{base}*4",
+      "$type": "dimension",
+      "$description": ""
+    },
+    "600": {
+      "$value": "{base}*6",
+      "$type": "dimension",
+      "$description": ""
+    },
+    "1000": {
+      "$value": "{base}*10",
+      "$type": "dimension",
+      "$description": ""
+    },
+    "050": {
+      "$value": "{base}*0.5",
+      "$type": "dimension",
+      "$description": ""
+    }
+  },
+  "radius": {
+    "100": {
+      "$value": "{linear.100}",
+      "$type": "borderRadius",
+      "$description": ""
+    },
+    "200": {
+      "$value": "{linear.200}",
+      "$type": "borderRadius",
+      "$description": ""
+    },
+    "400": {
+      "$value": "{linear.400}",
+      "$type": "borderRadius",
+      "$description": ""
+    }
+  }
+}
