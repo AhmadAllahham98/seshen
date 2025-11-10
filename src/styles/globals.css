@@ -1,5 +1,4 @@
 @import "tailwindcss";
-@import "src/styles/tokens.css";
 @import "tw-animate-css";
 
 @import './tokens/css/_colors.css';
@@ -7,10 +6,6 @@
 @import './tokens/css/_radius.css';
 @import './tokens/css/_spacing.css';
 @import './tokens/css/_typography.css';
-
-@import "tailwindcss/preflight";
-@import "tailwindcss/components";
-@import "tailwindcss/utilities";
 
 @custom-variant dark (&:is(.dark *));
 
